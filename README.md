@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/NishaSPotkule/DSALeetcode/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/NishaSPotkule/DSALeetcode/tree/master/0319-bulb-switcher) |
 | [0877-stone-game](https://github.com/NishaSPotkule/DSALeetcode/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/NishaSPotkule/DSALeetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/NishaSPotkule/DSALeetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -375,5 +376,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/NishaSPotkule/DSALeetcode/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/NishaSPotkule/DSALeetcode/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
